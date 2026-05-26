@@ -1,0 +1,24 @@
+{
+  "ports": [
+    {
+      "id": "START_PORT",
+      "name_cn": "起点港",
+      "name_en": "Start Port",
+      "lon": 122.2759,
+      "lat": 29.845,
+      "type": "passenger",
+      "max_draft": 5.0,
+      "description": "示例起点港口"
+    },
+    {
+      "id": "END_PORT",
+      "name_cn": "终点港",
+      "name_en": "End Port",
+      "lon": 122.38,
+      "lat": 29.9795,
+      "type": "passenger",
+      "max_draft": 6.0,
+      "description": "示例终点港口"
+    }
+  ]
+}

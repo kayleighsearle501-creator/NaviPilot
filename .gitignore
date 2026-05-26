@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+venv/
+cache/
+*.pyc
+map_cache.png
+map_meta.json
+.streamlit/
+config/ports.json
+cache_simple_path/
+data/cache/
